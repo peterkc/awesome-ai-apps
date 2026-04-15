@@ -5,8 +5,8 @@ description = "Advanced Hotel Finder Agent with AI-powered search and comprehens
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "agno>=1.7.7",
-    "mcp>=1.12.3",
+    "agno>=2.3.24",
+    "mcp>=1.23.0",
     "openai>=1.98.0",
     "streamlit>=1.47.1",
     "python-dotenv>=1.0.0",
@@ -16,7 +16,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=7.0.0",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.21.0",
     "black>=22.0.0",
     "isort>=5.10.0",
